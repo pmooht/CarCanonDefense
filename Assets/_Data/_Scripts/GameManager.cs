@@ -40,6 +40,10 @@ public class GameManager : MonoBehaviour
             Instantiate(contents.m_Levels[levelIndex].m_LevelPrefab);
             Debug.Log($"[GameManager] Loaded level {levelIndex + 1}");
         }
+
+        // Tìm GridManager sau khi level prefab được spawn
+        if (gridManager == null)
+            gridManager = FindObjectOfType<GridManager>();
     }
 
     // ── Game State ───────────────────────────────────────────

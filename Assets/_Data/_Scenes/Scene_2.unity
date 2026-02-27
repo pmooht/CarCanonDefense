@@ -751,7 +751,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 508283133}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1457653212}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: BtnRestart
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &508283133
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1135,7 +1147,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 745110810}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1457653212}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: BtnExit
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &745110810
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1256,7 +1280,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 839975346}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1457653212}
+        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_MethodName: Continue
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &839975346
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1939,6 +1975,8 @@ MonoBehaviour:
   contents: {fileID: 11400000, guid: 0595c63477c299d499fd1d72c22fabd2, type: 2}
   m_MainCamera: {fileID: 1583297882}
   gridManager: {fileID: 0}
+  winUI: {fileID: 530254881}
+  loseUI: {fileID: 1735350379}
 --- !u!4 &1457653213
 Transform:
   m_ObjectHideFlags: 0
@@ -2194,7 +2232,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1735350380
 RectTransform:
   m_ObjectHideFlags: 0

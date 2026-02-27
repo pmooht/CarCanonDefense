@@ -82,10 +82,10 @@ public class Car : MonoBehaviour
 
     private void Update()
     {
-        // if (GameControl.m_Current.IsGamePaused())
-        // {
-        //     return;
-        // }
+        if (GameManager.Current != null && GameManager.Current.IsGamePaused())
+        {
+            return;
+        }
 
         if (m_IsInSlot && Time.time >= m_NextFireTime)
         {
@@ -274,7 +274,7 @@ public class Car : MonoBehaviour
         }
         else
         {
-            InGameUI.Current.StartCoroutine(InGameUI.Current.ShowEmptySlotsMessage());
+            Debug.LogWarning("No available slot!");
             return;
         }
     }

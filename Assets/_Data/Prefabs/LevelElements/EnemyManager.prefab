@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &592555491125241781
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 592555491125241783}
+  - component: {fileID: 592555491125241780}
+  m_Layer: 0
+  m_Name: EnemyManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &592555491125241783
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 592555491125241781}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 26.89075, y: -22.798729, z: -0.9005667}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &592555491125241780
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 592555491125241781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38fe78da9779fe34bb1eda608843a6ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_EnemyType1Prefab: {fileID: 6666302433262190660, guid: 4eb1c0f8074b1ac4dafdc20d41d5af5c,
+    type: 3}
+  m_EnemyType2Prefab: {fileID: 6666302433262190660, guid: 7fd50f23e0b3c264fba34b35550ca8b2,
+    type: 3}
+  m_NumRows: 2
+  m_EnemiesPerRow: 1
+  m_NumEnemyType1: 1
+  m_NumEnemyType2: 1
+  m_RowSpacing: 40
+  m_EnemySpacing: 50
+  m_StartY: 100
+  m_StartX: 300
+  m_EnemySpeed: 60
+  m_SpawnInterval: 5

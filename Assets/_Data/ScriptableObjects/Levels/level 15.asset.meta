@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7e24ac4bc19516d4e82f42b080670072
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/ScriptableObjects/Levels/level 15.asset
+  uploadId: 798216

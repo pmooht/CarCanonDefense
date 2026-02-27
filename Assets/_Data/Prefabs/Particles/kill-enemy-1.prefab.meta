@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7bf5f128b679d4c45a801095d1239ae5
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Prefabs/Particles/kill-enemy-1.prefab
+  uploadId: 798216

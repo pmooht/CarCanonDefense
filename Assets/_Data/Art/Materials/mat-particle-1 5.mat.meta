@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: df831062420b43448bdc871ec0b1c3cf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Art/Materials/mat-particle-1 5.mat
+  uploadId: 798216

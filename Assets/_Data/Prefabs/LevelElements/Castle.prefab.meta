@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0676bc22d44e1e2468fd2e21f09e8a4f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Prefabs/LevelElements/Castle.prefab
+  uploadId: 798216

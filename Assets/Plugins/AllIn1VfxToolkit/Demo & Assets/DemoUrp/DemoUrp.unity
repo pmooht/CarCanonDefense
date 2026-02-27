@@ -2472,7 +2472,7 @@ MonoBehaviour:
   m_Interactable: 1
   m_TargetGraphic: {fileID: 2113618770}
   m_HandleRect: {fileID: 2113618769}
-  m_Direction: 2
+  direction: 2
   m_Value: 0
   m_Size: 1
   m_NumberOfSteps: 0
@@ -4767,7 +4767,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1211021056}
   m_FillRect: {fileID: 1677741489}
   m_HandleRect: {fileID: 1211021055}
-  m_Direction: 0
+  direction: 0
   m_MinValue: 0
   m_MaxValue: 1
   m_WholeNumbers: 0
@@ -7678,7 +7678,7 @@ MonoBehaviour:
   m_Interactable: 1
   m_TargetGraphic: {fileID: 59012990}
   m_HandleRect: {fileID: 59012989}
-  m_Direction: 2
+  direction: 2
   m_Value: 0
   m_Size: 1
   m_NumberOfSteps: 0
@@ -8947,7 +8947,7 @@ MonoBehaviour:
   m_Interactable: 1
   m_TargetGraphic: {fileID: 554862106}
   m_HandleRect: {fileID: 554862105}
-  m_Direction: 2
+  direction: 2
   m_Value: 0
   m_Size: 1
   m_NumberOfSteps: 0

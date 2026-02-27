@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a79064da856bb064fa5458f1f087489e
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Prefabs/Levels/level-5.prefab
+  uploadId: 798216

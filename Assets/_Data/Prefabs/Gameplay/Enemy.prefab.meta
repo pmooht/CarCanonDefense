@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 4eb1c0f8074b1ac4dafdc20d41d5af5c
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Prefabs/Gameplay/Enemy.prefab
+  uploadId: 798216

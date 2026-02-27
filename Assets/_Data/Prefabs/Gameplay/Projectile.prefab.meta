@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7a235e015b4b69042b2b655e91d2801b
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Prefabs/Gameplay/Projectile.prefab
+  uploadId: 798216

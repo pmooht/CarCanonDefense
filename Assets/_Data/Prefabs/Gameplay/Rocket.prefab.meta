@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: effbf53e423a3044c9123d77ff85d3f1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Prefabs/Gameplay/Rocket.prefab
+  uploadId: 798216

@@ -4,52 +4,32 @@
 TagManager:
   serializedVersion: 2
   tags:
-  - Action
-  - AutoCrouch
-  - Ragdoll
-  - Ignore Ragdoll
-  - Boss
+  - Target_Beast
+  - Target_Baloon
+  - BounceSurface
+  - Rope
+  - Block
+  - Menu
+  - Bar
+  - Ground
+  - Ladder
+  - FallDetector
+  - MainBall
+  - CloneBall
   - Enemy
-  - CompanionAI
-  - Weapon
-  - LookAt
-  - Dirt
-  - Wood
-  - Metal
-  - Concrete
-  - Glass
-  - Water
-  - LadderTrigger
-  - ExitWater
-  - Barrel
-  - FreeClimb
-  - ClimbDirection
-  - Zipline
-  - PlayerUI
-  - Collectable
-  - CoverPoint
-  - Interactable
-  - AIAction
+  - Castle
+  - Projectile
+  - Car
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Wall
   - Water
   - UI
   - 
   - 
-  - Player
-  - Enemy
-  - CompanionAI
-  - Triggers
-  - StopMove
-  - 
-  - HeadTrack
-  - BodyPart
-  - BlockAIRayCast
-  - Pushable
-  - CoverPoint
+  - Structure
   - 
   - 
   - 
@@ -62,7 +42,17 @@ TagManager:
   - 
   - 
   - 
-  - PostProcess
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
   m_SortingLayers:
   - name: Default
     uniqueID: 0

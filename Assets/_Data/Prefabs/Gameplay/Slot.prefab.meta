@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1eb9c25da3c0f46438bea0ba13503bcf
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Prefabs/Gameplay/Slot.prefab
+  uploadId: 798216

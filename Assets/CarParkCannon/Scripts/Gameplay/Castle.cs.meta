@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: d37192cc55620c841a8c5a6b4e8519e0
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Scripts/Gameplay/Castle.cs
+  uploadId: 798216

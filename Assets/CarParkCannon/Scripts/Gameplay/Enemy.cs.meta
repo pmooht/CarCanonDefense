@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: ce90e62ff0bdf0043b87835cb3bdbe55
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 337020
+  packageName: Car Park Cannon 2D - Game Template
+  packageVersion: 1.0
+  assetPath: Assets/CarParkCannon/Scripts/Gameplay/Enemy.cs
+  uploadId: 798216

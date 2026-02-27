@@ -7142,8 +7142,8 @@ CapsuleCollider:
   m_IsTrigger: 0
   m_Enabled: 1
   m_Radius: 0.5
-  m_Height: 3.9619315
-  m_Direction: 1
+  height: 3.9619315
+  direction: 1
   m_Center: {x: -0.009416811, y: 1.7936428, z: 0.0014734215}
 --- !u!1 &7321464865633370135
 GameObject:

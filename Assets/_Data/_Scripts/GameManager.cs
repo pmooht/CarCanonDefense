@@ -15,6 +15,8 @@ public class GameManager : MonoBehaviour
     [Header("UI Panels")]
     [SerializeField] private GameObject winUI;
     [SerializeField] private GameObject loseUI;
+    [SerializeField] private TMPro.TextMeshProUGUI levelNameText;
+    [SerializeField] private TMPro.TextMeshProUGUI messageText;
 
     private int m_GameState = 0; // 0 = Playing, 1 = Win, 2 = Lose
     private bool m_GamePaused = false;
@@ -28,25 +30,24 @@ public class GameManager : MonoBehaviour
     {
         m_GamePaused = false;
 
-        // Ẩn Win/Lose UI lúc đầu
         if (winUI != null)  winUI.SetActive(false);
         if (loseUI != null) loseUI.SetActive(false);
 
-        // Load level prefab tương ứng với level đã chọn
         if (gameplayData != null && contents != null)
         {
             int levelIndex = Mathf.Clamp(gameplayData.LevelNumber, 0, contents.m_Levels.Length - 1);
             gameplayData.LevelNumber = levelIndex;
             Instantiate(contents.m_Levels[levelIndex].m_LevelPrefab);
+
+            if (levelNameText != null)
+                levelNameText.text = $"Level {levelIndex + 1}";
+
             Debug.Log($"[GameManager] Loaded level {levelIndex + 1}");
         }
 
-        // Tìm GridManager sau khi level prefab được spawn
         if (gridManager == null)
             gridManager = FindObjectOfType<GridManager>();
     }
-
-    // ── Game State ───────────────────────────────────────────
 
     public bool IsGamePaused() => m_GamePaused;
 
@@ -90,8 +91,6 @@ public class GameManager : MonoBehaviour
         if (loseUI != null) loseUI.SetActive(false);
     }
 
-    // ── Buttons ──────────────────────────────────────────────
-
     public void BtnExit()
     {
         SceneManager.LoadScene("MainMenu");
@@ -110,13 +109,6 @@ public class GameManager : MonoBehaviour
             Debug.LogError("GridManager not found!");
     }
 
-    public void BtnAddSlot()
-    {
-        if (gridManager != null && gridManager.CanAddSlot)
-            gridManager.AddSlot();
-    }
-
-    /// <summary>Nút Continue ở WinUI — sang level tiếp theo</summary>
     public void Continue()
     {
         gameplayData.LevelNumber++;
@@ -124,5 +116,40 @@ public class GameManager : MonoBehaviour
             gameplayData.LevelNumber = 0;
 
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+
+    public void ShowMessage(string message, float duration = 1f)
+    {
+        if (messageText == null) return;
+        StopCoroutine(nameof(Co_ShowMessage));
+        StartCoroutine(Co_ShowMessage(message, duration));
+    }
+
+    private IEnumerator Co_ShowMessage(string message, float duration, float fadeDuration = 0.8f)
+    {
+        messageText.gameObject.SetActive(true);
+        messageText.text = message;
+
+        Color c = messageText.color;
+        c.a = 1f;
+        messageText.color = c;
+
+        yield return new WaitForSecondsRealtime(duration);
+
+        float elapsed = 0f;
+        while (elapsed < fadeDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            c.a = Mathf.Lerp(1f, 0f, elapsed / fadeDuration);
+            messageText.color = c;
+            yield return null;
+        }
+
+        c.a = 0f;
+        messageText.color = c;
+        messageText.gameObject.SetActive(false);
+
+        c.a = 1f;
+        messageText.color = c;
     }
 }

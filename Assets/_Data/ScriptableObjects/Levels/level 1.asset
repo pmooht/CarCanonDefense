@@ -14,6 +14,3 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_LevelPrefab: {fileID: 6841368181349520875, guid: d44bf479a9747e449875998a286533ac,
     type: 3}
-  m_ThrowNum: 2
-  m_MaxWallHits: 3
-  m_CameraSize: 500

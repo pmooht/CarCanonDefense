@@ -274,7 +274,7 @@ public class Car : MonoBehaviour
         }
         else
         {
-            Debug.LogWarning("No available slot!");
+            GameManager.Current?.ShowMessage("No available slot!", 1f);
             return;
         }
     }

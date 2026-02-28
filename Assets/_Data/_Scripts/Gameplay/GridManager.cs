@@ -19,14 +19,11 @@ public class GridManager : MonoBehaviour
 
     private Car[,] m_Grid;
     private List<Vector2Int> m_Slots = new List<Vector2Int>();
-    private List<GameObject> m_SlotObjects = new List<GameObject>();
-    private const int MAX_SLOTS = 5;
 
     public int Width => m_Width;
     public int Height => m_Height;
     public List<Vector2Int> Slots => m_Slots;
     public int SlotCount => m_Slots.Count;
-    public bool CanAddSlot => m_Slots.Count < MAX_SLOTS;
 
     public float RocketSpeed => m_RocketSpeed;
     public float ProjectileSpeed => m_ProjectileSpeed;
@@ -76,11 +73,15 @@ public class GridManager : MonoBehaviour
 
     private void GenerateSlots()
     {
-        m_InitialSlotCount = Mathf.Clamp(m_InitialSlotCount, 0, MAX_SLOTS);
-        for (int i = 0; i < m_InitialSlotCount; i++)
+        int count = Mathf.Max(1, m_InitialSlotCount);
+        int y = m_Height + 1;
+
+        for (int i = 0; i < count; i++)
         {
-            int x = Mathf.FloorToInt(i * (m_Width - 1) / (float)(m_InitialSlotCount - 1));
-            int y = m_Height + 1;
+            int x = count > 1
+                ? Mathf.RoundToInt(i * (m_Width - 1) / (float)(count - 1))
+                : m_Width / 2;
+            x = Mathf.Clamp(x, 0, m_Width - 1);
 
             Vector2Int slotPos = new Vector2Int(x, y);
             m_Slots.Add(slotPos);
@@ -90,10 +91,8 @@ public class GridManager : MonoBehaviour
                 Vector3 worldPos = GetWorldPosition(slotPos);
                 GameObject slotObj = Instantiate(m_SlotPrefab, worldPos, Quaternion.identity, transform);
                 slotObj.name = $"Slot_{x}_{y}";
-                m_SlotObjects.Add(slotObj);
             }
         }
-        RedistributeSlots();
     }
 
     public Vector3 GetWorldPosition(Vector2Int gridPos)
@@ -191,95 +190,6 @@ public class GridManager : MonoBehaviour
             Vector3 newWorldPos = GetWorldPosition(newPos);
             car.UpdatePosition(newPos, newWorldPos);
             m_Grid[newPos.x, newPos.y] = car;
-        }
-    }
-
-    public void AddSlot()
-    {
-        if (m_Slots.Count >= MAX_SLOTS)
-        {
-            return;
-        }
-
-        int previousCount = m_Slots.Count;
-        int newSlotIndex = m_Slots.Count;
-        m_Slots.Add(new Vector2Int(0, m_Height + 1));
-
-        RedistributeSlots();
-
-        if (m_Slots.Count - previousCount > 1)
-        {
-            while (m_Slots.Count > previousCount + 1)
-            {
-                m_Slots.RemoveAt(m_Slots.Count - 1);
-            }
-            RedistributeSlots();
-        }
-        else if (m_SlotObjects.Count > m_Slots.Count)
-        {
-            while (m_SlotObjects.Count > m_Slots.Count)
-            {
-                GameObject extra = m_SlotObjects[m_SlotObjects.Count - 1];
-                m_SlotObjects.RemoveAt(m_SlotObjects.Count - 1);
-                Destroy(extra);
-            }
-        }
-    }
-
-    private void RedistributeSlots()
-    {
-        int currentSlots = m_Slots.Count;
-        m_Slots.Clear();
-        HashSet<int> usedX = new HashSet<int>();
-
-        float totalWidth = 600f;
-        float slotSpacing = totalWidth / Mathf.Max(1, currentSlots - 1);
-        float slotSize = m_CellSize;
-
-        for (int i = 0; i < currentSlots; i++)
-        {
-            float xPixel = i * slotSpacing - (totalWidth - m_CellSize * m_Width) / 2;
-            int xGrid = Mathf.RoundToInt(xPixel / m_CellSize);
-            xGrid = Mathf.Clamp(xGrid, 0, m_Width - 1);
-
-            int originalX = xGrid;
-            int attempts = 0;
-            while (usedX.Contains(xGrid) && attempts < m_Width)
-            {
-                xGrid = (originalX + attempts + 1) % m_Width;
-                attempts++;
-            }
-
-            if (attempts >= m_Width)
-            {
-                xGrid = (xGrid + 1) % m_Width;
-            }
-
-            usedX.Add(xGrid);
-            int y = m_Height + 1;
-            Vector2Int slotPos = new Vector2Int(xGrid, y);
-            m_Slots.Add(slotPos);
-
-            if (i < m_SlotObjects.Count)
-            {
-                Vector3 worldPos = GetWorldPosition(slotPos);
-                m_SlotObjects[i].transform.position = worldPos;
-                m_SlotObjects[i].name = $"Slot_{xGrid}_{y}";
-            }
-            else if (i == m_SlotObjects.Count && m_SlotPrefab != null)
-            {
-                Vector3 worldPos = GetWorldPosition(slotPos);
-                GameObject slotObj = Instantiate(m_SlotPrefab, worldPos, Quaternion.identity, transform);
-                slotObj.name = $"Slot_{xGrid}_{y}";
-                m_SlotObjects.Add(slotObj);
-            }
-        }
-
-        while (m_SlotObjects.Count > m_Slots.Count)
-        {
-            GameObject extra = m_SlotObjects[m_SlotObjects.Count - 1];
-            m_SlotObjects.RemoveAt(m_SlotObjects.Count - 1);
-            Destroy(extra);
         }
     }
 

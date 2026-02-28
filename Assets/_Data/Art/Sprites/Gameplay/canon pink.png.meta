@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      canon pink_0: 5429844099232212469
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      enemy_blue_0: -2237093030951145115
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

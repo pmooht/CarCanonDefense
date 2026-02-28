@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      canon red_0: 2711113308045474704
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -147,7 +147,8 @@ TextureImporter:
     secondaryTextures: []
     spriteCustomMetadata:
       entries: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      canon blue_0: 8571002055245449389
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
